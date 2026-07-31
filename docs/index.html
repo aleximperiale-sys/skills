@@ -284,9 +284,9 @@
     <h1>133 skills for Salesforce, the enterprise stack, and the agents that run on both.</h1>
     <p class="sub">A directory of Claude Code skills built and vendored by Alex Imperiale \u2014 covering Agentforce and the Salesforce platform, the enterprise systems consultants integrate with, client-services practice, and advanced agentic architecture.</p>
     <div class="install-row">
-      <code class="install-code">npx skills add aleximperiale-sys/skills</code>
+      <code class="install-code">npx skills add Alex Imperiale/skills</code>
       <button class="copy-btn" id="copyInstall" type="button">Copy</button>
-      <a href="https://github.com/aleximperiale-sys/skills" target="_blank" rel="noopener" style="font-size:0.85rem; color:var(--ink-muted); margin-left:0.25rem;">View repo &rarr;</a>
+      <a href="https://github.com/Alex Imperiale/skills" target="_blank" rel="noopener" style="font-size:0.85rem; color:var(--ink-muted); margin-left:0.25rem;">View repo &rarr;</a>
     </div>
   </div>
 </div>
@@ -305,7 +305,7 @@
 <main id="main"></main>
 
 <footer>
-  Snapshot of <a href="https://github.com/aleximperiale-sys/skills" target="_blank" rel="noopener">aleximperiale-sys/skills</a> at the time this page was generated. Skill counts and content live in the repo \u2014 this page reflects a point-in-time export, not a live feed.
+  Snapshot of <a href="https://github.com/Alex Imperiale/skills" target="_blank" rel="noopener">Alex Imperiale/skills</a> at the time this page was generated. Skill counts and content live in the repo \u2014 this page reflects a point-in-time export, not a live feed.
 </footer>
 
 <script>
@@ -378,7 +378,7 @@
       html += '<div class="category-heading"><h2>' + label + '</h2><span class="n">' + items.length + '</span></div>';
       html += '<div class="rows">';
       items.forEach(d => {
-        const url = 'https://github.com/aleximperiale-sys/skills/blob/main/' + d.category + '/' + d.name + '/SKILL.md';
+        const url = 'https://github.com/Alex Imperiale/skills/blob/main/' + d.category + '/' + d.name + '/SKILL.md';
         html += '<a class="row" href="' + url + '" target="_blank" rel="noopener">' +
                   '<span class="skill-name">' + escapeHtml(d.name) + '</span>' +
                   '<span class="skill-desc">' + escapeHtml(d.description) + '</span>' +
@@ -393,7 +393,7 @@
   searchEl.addEventListener('input', renderList);
 
   document.getElementById('copyInstall').addEventListener('click', (e) => {
-    navigator.clipboard.writeText('npx skills add aleximperiale-sys/skills').then(() => {
+    navigator.clipboard.writeText('npx skills add Alex Imperiale/skills').then(() => {
       const btn = e.currentTarget;
       const orig = btn.textContent;
       btn.textContent = 'Copied';
